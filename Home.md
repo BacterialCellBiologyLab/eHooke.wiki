@@ -1,3 +1,3 @@
 Welcome to the eHooke wiki!
 
-https://media.giphy.com/media/g01ZnwAUvutuK8GIQn/giphy.mp4
+![](https://media.giphy.com/media/g01ZnwAUvutuK8GIQn/giphy.gif)
