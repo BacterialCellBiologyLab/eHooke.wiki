@@ -1,3 +1,4 @@
 Welcome to the eHooke wiki!
 
-![](https://tenor.com/Ra1M.gif)
+
+![](https://media.giphy.com/media/g01ZnwAUvutuK8GIQn/giphy-downsized.gif)
