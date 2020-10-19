@@ -1,2 +1,2 @@
 Welcome to the eHooke wiki!
-https://media.giphy.com/media/g01ZnwAUvutuK8GIQn/giphy.gif
+https://giphy.com/gifs/g01ZnwAUvutuK8GIQn/html5
